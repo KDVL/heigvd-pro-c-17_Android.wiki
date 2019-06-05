@@ -9,4 +9,4 @@ Welcome to the heigvd-pro-c-17_Android wiki!
 
 
 Documentation
-    The JavaDoc is HERE
+    The JavaDoc is [HERE](https://kdvl.github.io/heigvd-pro-c-17_Android/)
